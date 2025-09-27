@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Cognitive Coach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0D1117; color: #C9D1D9; }
+        .gradient-text { background: linear-gradient(90deg, #30C59B, #9673FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-fill-color: transparent; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header id="header" class="bg-[#0D1117]/50 backdrop-blur-lg sticky top-0 z-50 border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.5 7.5L10.5 5.5L8.5 7.5L12.5 11.5L15.5 8.5L12.5 5.5Z" fill="#9673FF"/><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z" fill="#C9D1D9"/><path d="M12.5 16.5L10.5 18.5L8.5 16.5L12.5 12.5L15.5 15.5L12.5 18.5Z" fill="#30C59B"/></svg>
+                <span class="text-xl font-bold text-white">Cognitive Coach</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="individuals.html" class="text-gray-300 hover:text-white transition-colors">For Individuals</a>
+                <a href="teams.html" class="text-gray-300 hover:text-white transition-colors">For Teams</a>
+                <a href="pricing.html" class="text-gray-300 hover:text-white transition-colors">Pricing</a>
+                <a href="contact.html" class="text-white font-semibold transition-colors">Contact</a>
+            </nav>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#" class="text-gray-300 hover:text-white">Log In</a>
+                <a href="pricing.html" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2 rounded-lg transition-colors">Get Started - It's Free</a>
+            </div>
+            <button id="mobile-menu-btn" class="md-hidden">
+                <i data-lucide="menu" class="text-white"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-4">
+            <a href="individuals.html" class="block text-gray-300 hover:text-white">For Individuals</a>
+            <a href="teams.html" class="block text-gray-300 hover:text-white">For Teams</a>
+            <a href="pricing.html" class="block text-gray-300 hover:text-white">Pricing</a>
+            <a href="contact.html" class="block text-white font-semibold">Contact</a>
+            <div class="border-t border-gray-700 pt-4 space-y-4">
+                 <a href="#" class="block text-gray-300 hover:text-white">Log In</a>
+                <a href="pricing.html" class="block bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2 rounded-lg text-center">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="contact" class="py-20">
+            <div class="container mx-auto px-6">
+                 <div class="text-center mb-12">
+                    <h1 class="text-4xl md:text-5xl font-bold text-white">Get in <span class="gradient-text">Touch</span></h1>
+                    <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-400">Have questions about our Teams plan or want a demo? We'd love to hear from you.</p>
+                </div>
+                <div class="max-w-2xl mx-auto bg-[#161B22] border border-gray-800 p-8 rounded-xl">
+                    <form action="#" method="POST">
+                        <div class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-300">Full Name</label>
+                                <div class="mt-1">
+                                    <input type="text" name="name" id="name" autocomplete="name" class="block w-full rounded-md border-gray-700 bg-[#0D1117] py-2 px-3 text-white shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">
+                                </div>
+                            </div>
+                             <div>
+                                <label for="email" class="block text-sm font-medium text-gray-300">Email Address</label>
+                                <div class="mt-1">
+                                    <input type="email" name="email" id="email" autocomplete="email" class="block w-full rounded-md border-gray-700 bg-[#0D1117] py-2 px-3 text-white shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-300">Message</label>
+                                <div class="mt-1">
+                                    <textarea id="message" name="message" rows="4" class="block w-full rounded-md border-gray-700 bg-[#0D1117] py-2 px-3 text-white shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"></textarea>
+                                </div>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full justify-center rounded-md border border-transparent bg-indigo-600 py-3 px-4 text-base font-medium text-white shadow-sm hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-900">
+                                    Send Message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#161B22] border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8">
+            <div class="text-center text-gray-500">
+                &copy; 2025 Cognitive Coach. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- Mobile Menu Toggle ---
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+        
+        // --- Render Lucide Icons ---
+        lucide.createIcons();
+    </script>
+</body>
+</html>

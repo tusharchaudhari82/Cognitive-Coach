@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | Cognitive Coach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0D1117; color: #C9D1D9; }
+        .gradient-text { background: linear-gradient(90deg, #30C59B, #9673FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-fill-color: transparent; }
+        .pricing-card { background-color: #161B22; border: 1px solid #30363D; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .pricing-card:hover { transform: translateY(-5px); }
+        .pricing-card-popular { border-color: #9673FF; transform: scale(1.05); box-shadow: 0 0 40px rgba(150, 115, 255, 0.2); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header id="header" class="bg-[#0D1117]/50 backdrop-blur-lg sticky top-0 z-50 border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.5 7.5L10.5 5.5L8.5 7.5L12.5 11.5L15.5 8.5L12.5 5.5Z" fill="#9673FF"/><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z" fill="#C9D1D9"/><path d="M12.5 16.5L10.5 18.5L8.5 16.5L12.5 12.5L15.5 15.5L12.5 18.5Z" fill="#30C59B"/></svg>
+                <span class="text-xl font-bold text-white">Cognitive Coach</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="individuals.html" class="text-gray-300 hover:text-white transition-colors">For Individuals</a>
+                <a href="teams.html" class="text-gray-300 hover:text-white transition-colors">For Teams</a>
+                <a href="pricing.html" class="text-white font-semibold transition-colors">Pricing</a>
+                <a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a>
+            </nav>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#" class="text-gray-300 hover:text-white">Log In</a>
+                <a href="pricing.html" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2 rounded-lg transition-colors">Get Started - It's Free</a>
+            </div>
+            <button id="mobile-menu-btn" class="md-hidden">
+                <i data-lucide="menu" class="text-white"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-4">
+            <a href="individuals.html" class="block text-gray-300 hover:text-white">For Individuals</a>
+            <a href="teams.html" class="block text-gray-300 hover:text-white">For Teams</a>
+            <a href="pricing.html" class="block text-white font-semibold">Pricing</a>
+            <a href="contact.html" class="block text-gray-300 hover:text-white">Contact</a>
+            <div class="border-t border-gray-700 pt-4 space-y-4">
+                 <a href="#" class="block text-gray-300 hover:text-white">Log In</a>
+                <a href="pricing.html" class="block bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2 rounded-lg text-center">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="pricing" class="py-20">
+            <div class="container mx-auto px-6 reveal">
+                <div class="text-center mb-16">
+                    <h1 class="text-4xl md:text-5xl font-bold text-white">Simple, <span class="gradient-text">Transparent Pricing</span></h1>
+                    <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-400">Choose the plan that's right for you. Start for free, upgrade when you're ready.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-5xl mx-auto items-start">
+                    <div class="pricing-card p-8 rounded-xl h-full flex flex-col">
+                        <h3 class="text-xl font-bold text-white">Starter</h3>
+                        <p class="text-gray-400 mt-2">For individuals getting started.</p>
+                        <p class="text-4xl font-extrabold text-white mt-6 mb-6">$0<span class="text-base font-normal text-gray-400">/ forever</span></p>
+                        <ul class="space-y-4 text-gray-300 flex-grow">
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Basic Habit Tracking</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>5-Minute Rule Nudges</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Basic Gamification</li>
+                        </ul>
+                        <a href="#" class="mt-8 block w-full text-center bg-gray-700 hover:bg-gray-600 text-white font-semibold py-3 rounded-lg transition-colors">Start for Free</a>
+                    </div>
+
+                    <div class="pricing-card pricing-card-popular p-8 rounded-xl h-full flex flex-col relative">
+                         <span class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full">MOST POPULAR</span>
+                        <h3 class="text-xl font-bold text-white">Pro</h3>
+                        <p class="text-gray-400 mt-2">For individuals who want to excel.</p>
+                        <p class="text-4xl font-extrabold text-white mt-6 mb-6">$12<span class="text-base font-normal text-gray-400">/ month</span></p>
+                         <ul class="space-y-4 text-gray-300 flex-grow">
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Everything in Starter, plus:</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Focus OS Distraction Blocking</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Advanced AI Coaching</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>80/20 Priority Analysis</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Deeper Progress Insights</li>
+                        </ul>
+                        <a href="#" class="mt-8 block w-full text-center bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-lg transition-colors">Upgrade to Pro</a>
+                    </div>
+
+                    <div class="pricing-card p-8 rounded-xl h-full flex flex-col">
+                        <h3 class="text-xl font-bold text-white">Teams</h3>
+                        <p class="text-gray-400 mt-2">For teams driving for results.</p>
+                        <p class="text-4xl font-extrabold text-white mt-6 mb-6">Custom</p>
+                        <ul class="space-y-4 text-gray-300 flex-grow">
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Everything in Pro, plus:</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Team Engine Facilitator</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Shared Goal Dashboards</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Team Health Analytics</li>
+                             <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-500 mr-3"></i>Priority Support</li>
+                        </ul>
+                         <a href="contact.html" class="mt-8 block w-full text-center bg-gray-700 hover:bg-gray-600 text-white font-semibold py-3 rounded-lg transition-colors">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#161B22] border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8">
+            <div class="text-center text-gray-500">
+                &copy; 2025 Cognitive Coach. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- Mobile Menu Toggle ---
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+        
+        // --- Render Lucide Icons ---
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>80/20 Module | Cognitive Coach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0D1117; color: #C9D1D9; }
+        .gradient-text { background: linear-gradient(90deg, #30C59B, #9673FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-fill-color: transparent; }
+        .module-container { background-color: #161B22; border: 1px solid #30363D; }
+        .task-item { background-color: #0D1117; border: 1px solid #30363D; }
+        .vital-few { border-left: 4px solid #30C59B; }
+        .trivial-many { border-left: 4px solid #484f58; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header id="header" class="bg-[#0D1117]/50 backdrop-blur-lg sticky top-0 z-50 border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.5 7.5L10.5 5.5L8.5 7.5L12.5 11.5L15.5 8.5L12.5 5.5Z" fill="#9673FF"/><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z" fill="#C9D1D9"/><path d="M12.5 16.5L10.5 18.5L8.5 16.5L12.5 12.5L15.5 15.5L12.5 18.5Z" fill="#30C59B"/></svg>
+                <span class="text-xl font-bold text-white">Cognitive Coach</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="individuals.html" class="text-gray-300 hover:text-white transition-colors">For Individuals</a>
+                <a href="teams.html" class="text-gray-300 hover:text-white transition-colors">For Teams</a>
+                <a href="pricing.html" class="text-gray-300 hover:text-white transition-colors">Pricing</a>
+                <a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="py-12 md:py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl md:text-5xl font-bold text-white">The 80/20 <span class="gradient-text">Impact Analyzer</span></h1>
+                <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-400">Not all tasks are created equal. Use the Pareto Principle to identify the vital few tasks that create most of your results.</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="module-container p-6 rounded-xl">
+                    <h2 class="text-2xl font-bold text-white mb-4">Step 1: List Your Tasks</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <label for="taskName" class="block text-sm font-medium text-gray-300">Task Description</label>
+                            <input type="text" id="taskName" placeholder="e.g., Draft the project proposal" class="mt-1 block w-full rounded-md border-gray-700 bg-[#0D1117] py-2 px-3 text-white shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                        </div>
+                        <div>
+                            <label for="taskImpact" class="block text-sm font-medium text-gray-300">Impact Score (1-10)</label>
+                            <input type="number" id="taskImpact" min="1" max="10" value="5" class="mt-1 block w-full rounded-md border-gray-700 bg-[#0D1117] py-2 px-3 text-white shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                        </div>
+                        <button id="addTaskBtn" class="w-full justify-center rounded-md border border-transparent bg-gray-700 hover:bg-gray-600 py-2 px-4 font-semibold text-white">Add Task</button>
+                    </div>
+
+                    <div id="taskList" class="mt-6 space-y-3">
+                        </div>
+                </div>
+
+                <div class="module-container p-6 rounded-xl">
+                     <h2 class="text-2xl font-bold text-white mb-4">Step 2: Analyze</h2>
+                     <p class="text-gray-400 mb-4">Click below to identify your highest-leverage activities.</p>
+                     <button id="analyzeBtn" class="w-full justify-center rounded-md border border-transparent bg-indigo-600 py-3 px-4 text-base font-medium text-white shadow-sm hover:bg-indigo-700">Find My Critical 20%</button>
+                
+                     <div id="resultsContainer" class="mt-6 space-y-6 hidden">
+                        <div>
+                            <h3 class="text-lg font-semibold text-white flex items-center"><i data-lucide="target" class="w-5 h-5 mr-2 text-green-400"></i>The Vital Few</h3>
+                            <p class="text-sm text-gray-400 mb-3">Focus here for 80% of your results.</p>
+                            <div id="vitalFew" class="space-y-3"></div>
+                        </div>
+
+                        <div>
+                            <h3 class="text-lg font-semibold text-white flex items-center"><i data-lucide="list" class="w-5 h-5 mr-2 text-gray-500"></i>The Trivial Many</h3>
+                            <p class="text-sm text-gray-400 mb-3">Delegate, defer, or delete these tasks.</p>
+                            <div id="trivialMany" class="space-y-3"></div>
+                        </div>
+                     </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script>
+        // --- DOM Elements ---
+        const taskNameInput = document.getElementById('taskName');
+        const taskImpactInput = document.getElementById('taskImpact');
+        const addTaskBtn = document.getElementById('addTaskBtn');
+        const taskListDiv = document.getElementById('taskList');
+        const analyzeBtn = document.getElementById('analyzeBtn');
+        const resultsContainer = document.getElementById('resultsContainer');
+        const vitalFewDiv = document.getElementById('vitalFew');
+        const trivialManyDiv = document.getElementById('trivialMany');
+        
+        // --- State ---
+        let tasks = [];
+        let taskIdCounter = 0;
+
+        // --- Functions ---
+        function renderTasks() {
+            taskListDiv.innerHTML = ''; // Clear the list
+            if (tasks.length === 0) {
+                taskListDiv.innerHTML = `<p class="text-center text-gray-500 italic">No tasks added yet.</p>`;
+                return;
+            }
+            tasks.forEach(task => {
+                const taskElement = document.createElement('div');
+                taskElement.className = 'task-item p-3 rounded-lg flex justify-between items-center';
+                taskElement.innerHTML = `
+                    <div>
+                        <p class="font-semibold text-white">${task.name}</p>
+                        <p class="text-sm text-gray-400">Impact: ${task.impact}</p>
+                    </div>
+                    <button data-task-id="${task.id}" class="delete-btn text-gray-500 hover:text-rose-500 text-2xl font-bold leading-none">&times;</button>
+                `;
+                taskListDiv.appendChild(taskElement);
+            });
+        }
+
+        function addTask() {
+            const name = taskNameInput.value.trim();
+            const impact = parseInt(taskImpactInput.value, 10);
+            
+            if (!name) {
+                alert('Please enter a task description.');
+                return;
+            }
+            if (isNaN(impact) || impact < 1 || impact > 10) {
+                alert('Please enter an impact score between 1 and 10.');
+                return;
+            }
+
+            tasks.push({ id: taskIdCounter++, name, impact });
+            taskNameInput.value = '';
+            taskImpactInput.value = '5';
+            taskNameInput.focus();
+            renderTasks();
+        }
+
+        function deleteTask(id) {
+            tasks = tasks.filter(task => task.id !== id);
+            renderTasks();
+        }
+
+        function analyzeTasks() {
+            if (tasks.length === 0) {
+                alert('Please add at least one task to analyze.');
+                return;
+            }
+
+            const sortedTasks = [...tasks].sort((a, b) => b.impact - a.impact);
+            const cutoffIndex = Math.ceil(sortedTasks.length * 0.2);
+            const vitalFew = sortedTasks.slice(0, cutoffIndex);
+            const trivialMany = sortedTasks.slice(cutoffIndex);
+
+            vitalFewDiv.innerHTML = '';
+            trivialManyDiv.innerHTML = '';
+
+            vitalFew.forEach(task => {
+                const el = document.createElement('div');
+                el.className = 'task-item p-3 rounded-lg vital-few';
+                el.innerHTML = `<p class="font-semibold">${task.name} <span class="text-gray-400">(Impact: ${task.impact})</span></p>`;
+                vitalFewDiv.appendChild(el);
+            });
+             if (vitalFew.length === 0) {
+                vitalFewDiv.innerHTML = `<p class="text-gray-500 italic">No high-impact tasks identified.</p>`;
+            }
+
+            trivialMany.forEach(task => {
+                const el = document.createElement('div');
+                el.className = 'task-item p-3 rounded-lg trivial-many';
+                el.innerHTML = `<p class="text-gray-300">${task.name} <span class="text-gray-500">(Impact: ${task.impact})</span></p>`;
+                trivialManyDiv.appendChild(el);
+            });
+            if (trivialMany.length === 0) {
+                trivialManyDiv.innerHTML = `<p class="text-gray-500 italic">No lower-impact tasks.</p>`;
+            }
+
+            resultsContainer.classList.remove('hidden');
+        }
+
+        // --- Event Listeners ---
+        addTaskBtn.addEventListener('click', addTask);
+        analyzeBtn.addEventListener('click', analyzeTasks);
+        
+        taskNameInput.addEventListener('keypress', function(event) {
+            if (event.key === 'Enter') {
+                addTask();
+            }
+        });
+
+        // Event delegation for delete buttons
+        taskListDiv.addEventListener('click', function(event) {
+            if (event.target && event.target.classList.contains('delete-btn')) {
+                const taskId = parseInt(event.target.getAttribute('data-task-id'), 10);
+                deleteTask(taskId);
+            }
+        });
+        
+        // --- Initial Render ---
+        renderTasks();
+        lucide.createIcons();
+    </script>
+</body>
+</html>

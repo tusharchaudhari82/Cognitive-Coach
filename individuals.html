@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Individuals | Cognitive Coach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0D1117; color: #C9D1D9; }
+        .gradient-text { background: linear-gradient(90deg, #30C59B, #9673FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-fill-color: transparent; }
+        .feature-card { background-color: #161B22; border: 1px solid #30363D; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .feature-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(48, 197, 155, 0.1); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header id="header" class="bg-[#0D1117]/50 backdrop-blur-lg sticky top-0 z-50 border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.5 7.5L10.5 5.5L8.5 7.5L12.5 11.5L15.5 8.5L12.5 5.5Z" fill="#9673FF"/><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z" fill="#C9D1D9"/><path d="M12.5 16.5L10.5 18.5L8.5 16.5L12.5 12.5L15.5 15.5L12.5 18.5Z" fill="#30C59B"/></svg>
+                <span class="text-xl font-bold text-white">Cognitive Coach</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="individuals.html" class="text-white font-semibold transition-colors">For Individuals</a>
+                <a href="teams.html" class="text-gray-300 hover:text-white transition-colors">For Teams</a>
+                <a href="pricing.html" class="text-gray-300 hover:text-white transition-colors">Pricing</a>
+                <a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a>
+            </nav>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#" class="text-gray-300 hover:text-white">Log In</a>
+                <a href="pricing.html" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2 rounded-lg transition-colors">Get Started - It's Free</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden">
+                <i data-lucide="menu" class="text-white"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-4">
+            <a href="individuals.html" class="block text-white font-semibold">For Individuals</a>
+            <a href="teams.html" class="block text-gray-300 hover:text-white">For Teams</a>
+            <a href="pricing.html" class="block text-gray-300 hover:text-white">Pricing</a>
+            <a href="contact.html" class="block text-gray-300 hover:text-white">Contact</a>
+            <div class="border-t border-gray-700 pt-4 space-y-4">
+                 <a href="#" class="block text-gray-300 hover:text-white">Log In</a>
+                <a href="pricing.html" class="block bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2 rounded-lg text-center">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="individuals" class="py-20 bg-[#0D1117]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h1 class="text-4xl md:text-5xl font-bold text-white">Become the <span class="gradient-text">Architect of Your Attention</span></h1>
+                    <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-400">The Personal Engine helps you design your focus, build habits that last, and finally conquer the work that matters most. Stop fighting distractions and start building a system for deep, meaningful work.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="feature-card p-8 rounded-xl reveal">
+                        <i data-lucide="brain-circuit" class="w-12 h-12 mb-6 text-indigo-400"></i>
+                        <h3 class="text-xl font-bold text-white mb-3">Find Your Focus, On Demand</h3>
+                        <p class="text-gray-400">Activate "Focus OS" to silence notifications and block distractions. Our AI helps you schedule deep work sessions when you're most effective, based on the work of <span class="font-semibold text-gray-300">Cal Newport</span>.</p>
+                    </div>
+                    <div class="feature-card p-8 rounded-xl reveal" style="transition-delay: 100ms;">
+                        <i data-lucide="repeat" class="w-12 h-12 mb-6 text-green-400"></i>
+                        <h3 class="text-xl font-bold text-white mb-3">Build Habits That Stick</h3>
+                        <p class="text-gray-400">Break down big goals into tiny actions. Our coach uses habit stacking and positive reinforcement to build your system for success, inspired by <span class="font-semibold text-gray-300">James Clear's "Atomic Habits"</span>.</p>
+                    </div>
+                    <div class="feature-card p-8 rounded-xl reveal" style="transition-delay: 200ms;">
+                        <i data-lucide="zap" class="w-12 h-12 mb-6 text-amber-400"></i>
+                        <h3 class="text-xl font-bold text-white mb-3">Beat Procrastination with Science</h3>
+                        <p class="text-gray-400">Feeling stuck? Get gentle, context-aware nudges based on neuroscience protocols to manage energy and get started, applying research from experts like <span class="font-semibold text-gray-300">Andrew Huberman</span>.</p>
+                    </div>
+                     <div class="feature-card p-8 rounded-xl reveal">
+                        <i data-lucide="clipboard-check" class="w-12 h-12 mb-6 text-sky-400"></i>
+                        <h3 class="text-xl font-bold text-white mb-3">Master the 5-Minute Rule</h3>
+                        <p class="text-gray-400">Overcome the inertia of starting. The coach prompts you to work on a daunting task for just five minutes. More often than not, that's all it takes to build momentum.</p>
+                    </div>
+                    <div class="feature-card p-8 rounded-xl reveal" style="transition-delay: 100ms;">
+                        <i data-lucide="scale" class="w-12 h-12 mb-6 text-rose-400"></i>
+                        <h3 class="text-xl font-bold text-white mb-3">Apply the 80/20 Principle</h3>
+                        <p class="text-gray-400">Our AI helps you identify the 20% of tasks that will yield 80% of the results. Prioritize effectively and invest your energy where it has the most impact.</p>
+                    </div>
+                    <div class="feature-card p-8 rounded-xl reveal" style="transition-delay: 200ms;">
+                        <i data-lucide="trending-up" class="w-12 h-12 mb-6 text-lime-400"></i>
+                        <h3 class="text-xl font-bold text-white mb-3">Gamify Your Progress</h3>
+                        <p class="text-gray-400">Earn XP for completed tasks, maintain streaks for consistency, and unlock achievements. Turn productivity into a motivating and rewarding game.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#161B22] border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8">
+            <div class="text-center text-gray-500">
+                &copy; 2025 Cognitive Coach. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- Mobile Menu Toggle ---
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // --- Scroll Reveal Animation ---
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // --- Render Lucide Icons ---
+        lucide.createIcons();
+    </script>
+</body>
+</html>
